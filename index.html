@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>De Grote Kerst Zuipquiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="sneeuw" aria-hidden="true"></div>
+
+  <header class="balk">
+    <div class="balk-links" id="positie"></div>
+    <div class="balk-rechts">
+      <button class="knopje" id="knop-scores" title="Scorebord (S)">Scores</button>
+      <button class="knopje" id="knop-full" title="Volledig scherm (F)">Volledig scherm</button>
+    </div>
+  </header>
+
+  <main id="podium"></main>
+
+  <footer class="onder">
+    <button class="nav" id="vorige" aria-label="Vorige">&larr;</button>
+    <div class="voortgang"><div class="voortgang-vul" id="voortgang"></div></div>
+    <button class="nav" id="volgende" aria-label="Volgende">&rarr;</button>
+  </footer>
+
+  <aside class="scorepaneel" id="scorepaneel" aria-hidden="true">
+    <div class="scorepaneel-kop">
+      <h2>Scorebord</h2>
+      <button class="knopje" id="sluit-scores">Sluiten</button>
+    </div>
+    <div id="scorelijst"></div>
+  </aside>
+
+  <div class="sneltoetsen">
+    <kbd>&rarr;</kbd> volgende <kbd>Shift</kbd>+<kbd>&rarr;</kbd> volgende ronde <kbd>Spatie</kbd> start/pauze <kbd>R</kbd> antwoord <kbd>T</kbd> timer <kbd>S</kbd> scores <kbd>F</kbd> scherm
+  </div>
+
+  <div class="slot" id="slot">
+    <form class="slot-kaart" id="slot-form" autocomplete="off">
+      <span class="label">Kerst 2026</span>
+      <h1>De Grote Kerst <em>Zuipquiz</em></h1>
+      <p class="slot-host">Host: <b>David</b>. Alleen de host heeft de code.</p>
+      <input id="slot-code" type="password" inputmode="numeric" maxlength="8" placeholder="Code" aria-label="Code">
+      <button class="grote-knop breed" type="submit" id="slot-knop">Open de quiz</button>
+      <p class="slot-melding" id="slot-melding"></p>
+    </form>
+  </div>
+
+  <script src="slot.js"></script>
+</body>
+</html>
